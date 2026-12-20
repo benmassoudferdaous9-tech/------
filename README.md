@@ -1,4 +1,4 @@
-[Uploading hafsid-game.html…]()
+[hafsid-game.html](https://github.com/user-attachments/files/36622304/hafsid-game.html)
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
